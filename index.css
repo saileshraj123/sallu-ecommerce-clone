@@ -1,0 +1,2315 @@
+#top{
+  width: 100%;
+  height: 140px;
+  background-color:rgba(144, 238, 144, 0.114); 
+}
+
+#user{
+  width: 20px;
+  height: 20px;
+  background-color: aquamarine;
+}
+#left{
+  width:120px;
+  height:760px;
+  display: inline-block;
+  background-color:rgba(144, 238, 144, 0.114);
+  
+
+}
+
+#sidebar{
+  display: flex;
+  width: 250px;
+  height: 100%;
+  background-color: rgb(128, 192, 128); 
+  /* border: 2px solid black; */
+  display: inline-block;
+  position:fixed;
+  top:0px;
+  /* margin-left: -10px; */
+  z-index: 2;
+  margin-left:-310px;
+  box-shadow: 5px 5px 10px;
+  transition:ease-out 0.4s;
+}
+#sidebar h3{
+  width:92%;
+  height: 50px;
+  display: flex;
+  justify-content: baseline;
+  margin: 0px;
+  padding-left: 20px;
+  font-size: 20px;
+}
+#sidebar h3 i{
+  padding-right: 15px;
+  font-size: larger;
+}
+
+#sidebar h3:hover{
+  color:white;
+  box-shadow:2px 2px 10px black;
+  /* background-color:rgba(255, 255, 255, 0.453); */
+  transition: ease-in 0.1s;
+  font-weight: bold;
+  /* font-size: 22px; */
+  text-shadow: 2px 2px 10px black;
+}
+h3{
+  align-items: center;
+  font-size: large;
+  font-family:sans-serif;
+  color:black;
+  text-shadow:rgba(245, 245, 245, 0.567);
+}
+#socialmedia{
+  position: absolute;
+  /* left: 40px; */
+  bottom: 100px;
+  display: flex;
+  justify-self: center;
+  justify-content: center;
+  align-items: center;
+  width: 140px;
+  height: 50px;
+  /* background-color: blue; */
+}
+#socialmedia i {
+  font-size: 30px;
+  color: #FF0000; /* YouTube red */
+  color: black;
+  padding: 6px;
+}
+#socialmedia i:hover{
+  font-size: 33px;
+  text-shadow: 2px 2px 10px white;
+}
+#padone{
+  padding-right: 35px;
+  font-size:30px;
+  
+}
+#padtwo{
+  padding-right: 35px;
+  font-size:30px;
+  
+}
+#dot:checked ~  #sidebar{
+  margin-left: -10px;
+}
+#dot:checked ~  #top{
+  background-color: rgba(0, 0, 0, 0.979);
+}
+#dot{
+  display: none;
+}
+
+ #cross{
+  justify-items:center;
+  align-items: center;
+  font-size: x-large;
+  font-weight: bolder;
+  position: absolute;
+  top: 0px;
+  left: 226px;
+  color:white;
+  background-color: black;
+  border-top-right-radius:3px ;
+  border-bottom-left-radius: 3px;
+  padding: 3px;
+}
+#account
+{
+  border: none;
+  box-shadow: none;
+}
+#cross:hover{
+  color: white;
+  text-shadow: 2px 2px 10px black;
+  background-color: black;
+}
+.click{
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  font-size: 40px;
+  font-weight: bolder;
+  line-height: 40px;
+  margin-top: 40px;
+  margin-left: 7px;
+}
+.click:hover{
+  font-size: 45px;
+  text-shadow: 1px 1px 1px;
+}
+#left ul li{
+  height: 80px;
+  width: 133px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left: -49px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin-bottom: 4px; */
+  font-size: large;
+  /* box-shadow: 0px 0px 0.5px 1px; */
+  /* border: 1px solid black; */
+}
+#left ul li:hover{
+  background-color: red;
+  box-shadow: 0.5px 0.5px 0.5px 05px 10px;
+  transition: ease-out 0.1s;
+  color: white;
+  font-size: x-large;
+}
+
+#tops{
+  width: 100%;
+  height: 80px;
+  
+  background-color:rgba(0, 128, 0, 0.462);
+  background-color:rgba(240, 255, 255, 0.629);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 2px 2px 4px black;
+}
+#tops:hover{
+  background-color:rgba(240, 255, 255, 0.899);
+}
+#sallus{
+  font-family: 'Brush Script MT', cursive; 
+  font-size: 34px; 
+  color: blue; 
+  padding-right: 20px;
+}
+#zones{
+  font-family: 'Brush Script MT', cursive; /* cursive font */
+  font-size: 34px;   /* bigger size */
+  color: red;        /* text color */
+  font-weight: bold; /* bold text */
+}
+#sallu {
+  font-family: 'Brush Script MT', cursive; 
+  font-size: 30px; 
+  color: blue;     
+}
+#zone {
+  font-family: 'Brush Script MT', cursive; /* cursive font */
+  font-size: 30px;   /* bigger size */
+  color: red;        /* text color */
+  font-weight: bold; /* bold text */
+  padding-left: 10px;
+  padding-right: 30px;
+}
+#set{
+  position:absolute;
+  top:-12px;
+}
+#mob,#electronics,#shirt,#jeans,#tv,#toys,#bag,#purse,#pant,#utensils,#wooden,#pillow{
+  display: inline-block;
+  padding-left: 50px;
+}
+
+#all{
+  display: inline-block;
+  position: absolute;
+  left: 300px;
+  top: 50px;
+}
+#sailesh{
+  height: 35px;
+  width: 450px;
+  background-color: rgba(211, 211, 211, 0.423);
+  border-radius: 2px;
+  border: none;
+  font-size: larger;
+  display: inline-block;
+
+}
+button{
+  height: 35px;
+  width: 70px;
+  font-size: large;
+  border: none;
+  background-color:blueviolet;
+  border-radius: 2px;
+  color: white;
+}
+button:hover{
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+  border:none;
+}
+#prof{
+  width: 20px;
+  height: 10px;
+  font-size: medium;
+  border-radius: 2px;
+}
+
+#text{
+  margin-left: 80px;
+  font-family:cursive;
+}
+#sailesh:hover{
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+  border:none;
+  transition: ease-out 0.4s;
+}
+#sailesh:active{
+  border: none;
+}
+#flipkart{
+  display: flex;
+  display: inline-block;
+  width: 105px;
+  height:105px;
+  position: absolute;
+  left: 40px;
+  top: 11px;
+
+}
+#sailesh{
+  font-family: 'Times New Roman', Times, serif;
+}
+#item{
+  width: 100%;
+  height: 20px;
+  border-bottom: 0.1px  grey;
+  position: absolute;
+  top: 107px;
+  left: 95px;
+  display: inline-block;
+  font-size: large;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-shadow: 1px;
+
+}
+body{
+   background-color:rgba(144, 238, 144, 0.192);
+}
+/*--------------------------------------------*/
+#mob:hover{
+  text-decoration: underline;
+  color: red;
+}
+#electronics:hover{
+  text-decoration: underline;
+  color: red;
+}
+#shirt:hover{
+  text-decoration: underline;
+  color: red;
+}
+#jeans:hover{
+  text-decoration: underline;
+  color: red;
+}
+#tv:hover{
+  text-decoration: underline;
+  color: red;
+}
+#toys:hover{
+  text-decoration: underline;
+  color: red;
+}
+#bag:hover{
+  text-decoration: underline;
+  color: red;
+}
+#purse:hover{
+  text-decoration: underline;
+  color: red;
+}
+#pant:hover{
+  text-decoration: underline;
+  color: red;
+}
+#utensils:hover{
+  text-decoration: underline;
+  color: red;
+}
+#wooden:hover{
+  text-decoration: underline;
+  color: red;
+}
+#pillow:hover{
+  text-decoration: underline;
+  color: red;
+}
+#lcorner{
+  display: inline-block;
+}
+
+#outermost{
+  height: 775px;
+  width: 1500px;
+  position: absolute;
+  top: 135px;
+  left: 111px;
+  display:flex;
+  flex-wrap: wrap;
+  border-radius: 5px;
+  justify-content: space-evenly;
+  align-content: space-evenly;
+  transition:ease-in;
+  background-color:rgba(144, 238, 144, 0.025);
+}
+#outermost #one{
+  height: 370px;
+  width: 220px;
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;  
+}
+#outermost #one img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #one #none{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #one #cone{
+  margin: 0%;  
+}
+#outermost #one #theoryone{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #one #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #one #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #one #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+  box-shadow: 0.8px 0.8px 1px black;
+  
+}
+#outermost #one:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #one #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#outermost #one #percent:hover{
+  text-decoration:underline;
+}
+
+/*------------------------------two-----------------------------------------------------------------*/
+#outermost #two{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #two img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #two #ntwo{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #two #ctwo{
+  margin: 0%;  
+}
+#outermost #two #theorytwo{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #two #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #two #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #two #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #two:hover{
+  box-shadow: 2px 2px 5px;
+}
+#outermost #two #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#outermost #two #percent:hover{
+  text-decoration:underline;
+}
+/*third--------------------------------------------------------------------*/
+#outermost #three{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #three img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #three #nthree{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #three #cthree{
+  margin: 0%;  
+}
+#outermost #three #theorythree{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #three #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #three #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #three #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #three:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #three #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#outermost #three #percent:hover{
+  text-decoration:underline;
+}
+/*fourth-------------------------------------------------------------------------------*/
+#outermost #four{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #four img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #four #nfour{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #four #cfour{
+  margin: 0%;  
+}
+#outermost #four #theoryfour{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #four #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #four #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #four #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #four:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #four #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#outermost #four #percent:hover{
+  text-decoration:underline;
+}
+/*-----------------------FIVE-----------------------*/
+#outermost #five{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #five img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #five #nfive{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #five #cfive{
+  margin: 0%;  
+}
+#outermost #five #theoryfive{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #five #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #five #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #five #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #five:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #five #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#outermost #five #percent:hover{
+  text-decoration:underline;
+}
+/*--------------------------------six-------------------------------------------*/
+#outermost #six{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #six img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #six #nsix{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #six #csix{
+  margin: 0%;  
+}
+#outermost #six #theorysix{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #six #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #six #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #six #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #six:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #six #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #six #percent:hover{
+  text-decoration:underline;
+}
+/*----------------------------seven----------------------------------------*/
+#outermost #seven{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #seven img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #seven #nseven{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #seven #cseven{
+  margin: 0%;  
+}
+#outermost #seven #theoryseven{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #seven #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #seven #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #seven #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #seven:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #seven #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #seven #percent:hover{
+  text-decoration:underline;
+}
+/*----eight----------------------------------------*/
+#outermost #eight{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #eight img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #eight #neight{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #eight #ceight{
+  margin: 0%;  
+}
+#outermost #eight #theoryeight{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #eight #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #eight #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #eight #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #eight:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #eight #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #eight #percent:hover{
+  text-decoration:underline;
+}
+/*------------------NINE--------------------------------------------------------*/
+#outermost #nine{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #nine img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #nine #nnine{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #nine #cnine{
+  margin: 0%;  
+}
+#outermost #nine #theorynine{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #nine #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #nine #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #nine #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #nine:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #nine #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #nine #percent:hover{
+  text-decoration:underline;
+}
+/*--------------------ten--------------------------------------------------------------------*/
+#outermost #ten{
+  height: 370px;
+  width: 220px;
+ 
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #ten img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #ten #nten{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #ten #cten{
+  margin: 0%;  
+}
+#outermost #ten #theoryten{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #ten #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #ten #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #ten #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #ten:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #ten #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #ten #percent:hover{
+  text-decoration:underline;
+}
+/*-------------------------eleven------------------------------*/
+#outermost #eleven{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #eleven img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #eleven #neleven{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #eleven #celeven{
+  margin: 0%;  
+}
+#outermost #eleven #theoryeleven{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #eleven #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #eleven #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #eleven #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #eleven:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #eleven #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #eleven #percent:hover{
+  text-decoration:underline;
+}
+/*-------------------------twelve----------------------------------------------*/
+#outermost #twelve{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#outermost #twelve img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#outermost #twelve #ntwelve{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#outermost #twelve #ctwelve{
+  margin: 0%;  
+}
+#outermost #twelve #theorytwelve{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#outermost #twelve #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#outermost #twelve #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#outermost #twelve #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#outermost #twelve:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#outermost #twelve #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#outermost #twelve #percent:hover{
+  text-decoration:underline;
+}
+/*----------------------------------outerbox  end-------------------------------------------------------*/
+#mobbox{
+  display: none;
+}
+#mobbox ul{
+  list-style-type: none;
+  margin-left: -10px;
+}
+#mob:hover ~ #mobbox{
+  position:absolute;
+  left: 40px;
+  top: 40px;
+  height: 180px;
+  width: 110px;
+  background-color:plum;
+  color: black;
+  z-index:1;  
+  display: inline-block;
+  border: 0.5px solid black;
+  box-shadow: 5px 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#mob:hover ~ #mobbox ul li{
+  padding: 4px;
+  padding-bottom: 6px;
+  padding-top: 5px;
+  padding-left: 10px;
+  margin-left: -25px; 
+}
+/*----------------------------------------*/
+#electronicsbox{
+  display: none;
+}
+#electronicsbox ul{
+  list-style-type: none;
+  margin-left: -10px;
+}
+#electronics:hover ~ #electronicsbox{
+  position:absolute;
+  left: 150px;
+  top: 40px;
+  height: 180px;
+  width: 110px;
+  background-color:plum;
+  color: black;
+  z-index:1;  
+  display: inline-block;
+  border: 0.5px solid black;
+  box-shadow: 5px 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#electronics:hover ~ #electronicsbox ul li{
+  padding: 4px;
+  padding-bottom: 6px;
+  padding-top: 5px;
+  padding-left: 10px;
+  margin-left: -25px; 
+}
+
+/*-----shirtbox--------------------------------------------------------------------------*/
+
+#shirtbox{
+  display: none;
+}
+#shirtbox ul{
+  list-style-type: none;
+  margin-left: -10px;
+}
+#shirt:hover ~ #shirtbox{
+  position:absolute;
+  left: 260px;
+  top: 40px;
+  height: 180px;
+  width: 110px;
+  background-color:plum;
+  color: black;
+  z-index:1;  
+  display: inline-block;
+  border: 0.5px solid black;
+  box-shadow: 5px 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#shirt:hover ~ #shirtbox ul li{
+  padding: 4px;
+  padding-bottom: 6px;
+  padding-top: 5px;
+  padding-left: 10px;
+  margin-left: -25px; 
+}
+/*------------------------------------------------------------------*/
+#jeansbox{
+  display: none;
+}
+#jeansbox ul{
+  list-style-type: none;
+  margin-left: -10px;
+}
+#jeans:hover ~ #jeansbox{
+  position:absolute;
+  left: 370px;
+  top: 40px;
+  height: 180px;
+  width: 110px;
+  background-color:plum;
+  color: black;
+  z-index:1;  
+  display: inline-block;
+  border: 0.5px solid black;
+  box-shadow: 5px 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+#jeans:hover ~ #jeansbox ul li{
+  padding: 4px;
+  padding-bottom: 6px;
+  padding-top: 5px;
+  padding-left: 10px;
+  margin-left: -25px; 
+}
+/*------------------------------------------------------------------*/
+#tvbox{
+  display: none;
+}
+#tvbox ul{
+  list-style-type: none;
+  margin-left: -10px;
+}
+#tv:hover ~ #tvbox{
+  position:absolute;
+  left: 430px;
+  top: 40px;
+  height: 180px;
+  width: 110px;
+  background-color:plum;
+  color: black;
+  z-index:1;  
+  display: inline-block;
+  border: 0.5px solid black;
+  box-shadow: 5px 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+#tv:hover ~ #tvbox ul li{
+  padding: 4px;
+  padding-bottom: 6px;
+  padding-top: 5px;
+  padding-left: 10px;
+  margin-left: -25px; 
+}
+/*------------------------------------------------------------------*/
+/*------------------------------------------------------------------*/
+/*---------------------------Soutermost----------------------------------------------------*/
+#between{
+  /* position: absolute; */
+  width: 1500px;
+  height: 205px;
+  margin-top: 40px;
+  justify-content: center;
+  align-items: center;
+}
+#between img{
+  width: 1500px;
+  height: 205px;
+  block-size:100%;
+}
+#between img:hover{
+ box-shadow: 2px 2px 20px;
+}
+
+/* #sleft{
+  margin-top: 20px;
+  position: absolute;
+  left: 02px;
+  width: 130px;
+  height: 100%;
+  border: 2px solid black;
+} */
+/*------------------soutermost-------------start-------------------------------*/
+#soutermost{
+  margin-top: 30px;
+  position:absolute;
+  left: 134px;
+  width: 100%;
+  height: 775px;
+  display:flex;
+  flex-wrap: wrap;
+  border-radius: 5px;
+  justify-content: space-evenly;
+  align-content: space-evenly;
+  transition:ease-in;
+  background-color:rgba(144, 238, 144, 0.025);
+}
+#soutermost #one{
+  height: 370px;
+  width: 220px;
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;  
+}
+#soutermost #one img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #one #none{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #one #cone{
+  margin: 0%;  
+}
+#soutermost #one #theoryone{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #one #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #one #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #one #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+  box-shadow: 0.8px 0.8px 1px black;
+  
+}
+#soutermost #one:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #one #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#soutermost #one #percent:hover{
+  text-decoration:underline;
+}
+
+/*------------------------------two-----------------------------------------------------------------*/
+#soutermost #two{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #two img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #two #ntwo{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #two #ctwo{
+  margin: 0%;  
+}
+#soutermost #two #theorytwo{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #two #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #two #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #two #buy{
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #two:hover{
+  box-shadow: 2px 2px 5px;
+}
+#soutermost #two #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black;
+}
+
+#soutermost #two #percent:hover{
+  text-decoration:underline;
+}
+/*third--------------------------------------------------------------------*/
+#soutermost #three{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #three img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #three #nthree{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #three #cthree{
+  margin: 0%;  
+}
+#soutermost #three #theorythree{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #three #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #three #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #three #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #three:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #three #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#soutermost #three #percent:hover{
+  text-decoration:underline;
+}
+/*fourth-------------------------------------------------------------------------------*/
+#soutermost #four{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #four img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #four #nfour{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #four #cfour{
+  margin: 0%;  
+}
+#soutermost #four #theoryfour{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #four #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #four #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #four #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #four:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #four #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#soutermost #four #percent:hover{
+  text-decoration:underline;
+}
+/*-----------------------FIVE-----------------------*/
+#soutermost #five{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #five img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #five #nfive{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #five #cfive{
+  margin: 0%;  
+}
+#soutermost #five #theoryfive{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #five #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #five #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #five #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #five:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #five #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+
+#soutermost #five #percent:hover{
+  text-decoration:underline;
+}
+/*--------------------------------six-------------------------------------------*/
+#soutermost #six{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #six img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #six #nsix{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #six #csix{
+  margin: 0%;  
+}
+#soutermost #six #theorysix{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #six #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #six #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #six #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #six:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #six #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #six #percent:hover{
+  text-decoration:underline;
+}
+/*--------------- ------------------------------------------sleft------------------------------*/
+#sleft{
+  margin-top: 20px;
+  position: absolute;
+  left: 02px;
+  width: 130px;
+  height: 100%;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-content: space-around;
+}
+#a{
+  background-color: rgba(221, 160, 221, 0.364);
+  height: 120px;
+  width: 100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  padding: 5px;
+  
+  border-radius: 10px;
+}
+#a:hover{
+  box-shadow:2px 2px 8px black;
+  margin-top:5px ;
+  transition: ease-out 0.2s;
+  background-color: plum;
+}
+#b{
+  background-color: rgba(221, 160, 221, 0.364);
+  height: 120px;
+  width: 100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  padding: 5px;
+  
+  
+  border-radius: 10px;
+}
+#b:hover{
+  box-shadow:2px 2px 8px black;
+  margin-top:5px ;
+  transition: ease-out 0.2s;
+}
+#c{
+  background-color: rgba(221, 160, 221, 0.364);
+  height: 120px;
+  width: 100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  padding: 5px;
+  
+  border-radius: 10px;
+}
+#c:hover{
+  box-shadow:2px 2px 8px black;
+  margin-top:5px ;
+  transition: ease-out 0.2s;
+}
+#d{
+  background-color: rgba(221, 160, 221, 0.364);
+  height: 120px;
+  width: 100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  padding: 5px;
+  
+  border-radius: 10px;
+}
+#d:hover{
+  box-shadow:2px 2px 8px black;
+  margin-top:5px ;
+  transition: ease-out 0.2s;
+}
+
+
+
+
+
+
+/*----------------------------seven----------------------------------------*/
+#soutermost #seven{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #seven img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #seven #nseven{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #seven #cseven{
+  margin: 0%;  
+}
+#soutermost #seven #theoryseven{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #seven #discount{
+  margin: 0px;
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #seven #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #seven #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #seven:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #seven #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #seven #percent:hover{
+  text-decoration:underline;
+}
+/*----eight----------------------------------------*/
+#soutermost #eight{
+  height: 370px;
+  width: 220px;
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #eight img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #eight #neight{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #eight #ceight{
+  margin: 0%;  
+}
+#soutermost #eight #theoryeight{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #eight #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #eight #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #eight #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #eight:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #eight #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #eight #percent:hover{
+  text-decoration:underline;
+}
+/*------------------NINE--------------------------------------------------------*/
+#soutermost #nine{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #nine img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #nine #nnine{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #nine #cnine{
+  margin: 0%;  
+}
+#soutermost #nine #theorynine{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #nine #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #nine #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #nine #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #nine:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #nine #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #nine #percent:hover{
+  text-decoration:underline;
+}
+/*--------------------ten--------------------------------------------------------------------*/
+#soutermost #ten{
+  height: 370px;
+  width: 220px;
+ 
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #ten img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #ten #nten{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #ten #cten{
+  margin: 0%;  
+}
+#soutermost #ten #theoryten{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #ten #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #ten #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #ten #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #ten:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #ten #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #ten #percent:hover{
+  text-decoration:underline;
+}
+/*-------------------------eleven------------------------------*/
+#soutermost #eleven{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #eleven img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #eleven #neleven{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #eleven #celeven{
+  margin: 0%;  
+}
+#soutermost #eleven #theoryeleven{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #eleven #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #eleven #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #eleven #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #eleven:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #eleven #buy:hover{
+  
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #eleven #percent:hover{
+  text-decoration:underline;
+}
+/*-------------------------twelve----------------------------------------------*/
+#soutermost #twelve{
+  height: 370px;
+  width: 220px;
+  
+  border-radius: 5px;
+  padding: 2px;
+  transition: ease-out 0.5s;
+}
+#soutermost #twelve img{
+  width: 220px;  
+  height: 235px;  
+  background-color: beige;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+#soutermost #twelve #ntwelve{
+  margin: 0%; 
+  font-weight: bold; 
+}
+#soutermost #twelve #ctwelve{
+  margin: 0%;  
+}
+#soutermost #twelve #theorytwelve{
+  padding-left: 5px;
+  padding-top: 5px;
+  font-size: xx-large;
+  margin: 0px;
+  display: inline-block;
+}
+#soutermost #twelve #discount{
+  margin: 0px;
+
+  color:grey;
+  text-decoration: line-through;
+  display: inline-block;
+}
+#soutermost #twelve #percent{
+  color: rgb(13, 129, 13);
+  display: inline-block;
+  padding-left: 5px;
+  margin: 0px;
+}
+#soutermost #twelve #buy{
+  
+  height: 20px;
+  width: 80px;
+  margin-left: 95px;
+  margin-top: -15px;
+  border: 2px solid orange;
+  background-color:orange;
+  box-shadow: 0.8px 0.8px 1px black;
+  border-radius: 2px;
+  color: white;
+  padding: 2px;
+}
+#soutermost #twelve:hover{
+  box-shadow: 2px 2px 5px;
+  
+}
+#soutermost #twelve #buy:hover{
+  border: 2px solid orangered;
+  background-color:orangered;
+  box-shadow: 1px 1px 3px black ;
+}
+#soutermost #twelve #percent:hover{
+  text-decoration:underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
